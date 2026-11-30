@@ -47,11 +47,3 @@ The dashboard displays:
 - Historical timeline (filterable by 4-hour slots)
 - Manual reading history with images
 
-## 🚀 Setup
-
-```bash
-# Install dependencies
-pip install nicegui plotly
-
-# Run the dashboard
-py dashboard.py
