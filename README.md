@@ -1,12 +1,12 @@
 # 🌱 PlantBOT — IoT Plant Health Monitoring System
 
-A low-cost Raspberry Pi-based system that monitors plant health by combining 
-image-based pixel analysis with environmental sensor data, displayed on a 
-real-time dashboard with AI-powered disease detection.
+A low-cost (~₹7,300), benchtop IoT plant-health diagnostic and microclimate
+monitoring station using a split edge–hub architecture
+(Raspberry Pi 3A+ edge node paired with a Windows laptop analytics hub).
 
 ## 📌 Overview
 
-Manual plant monitoring is slow and often detects problems too late. PlantBOT 
+Manual plant monitoring is slow and often detects problems too late. PlantBOT
 automates this by continuously tracking plant conditions and flagging early 
 signs of stress or disease — making precision agriculture accessible at a 
 fraction of the cost.
@@ -28,7 +28,8 @@ fraction of the cost.
 | Capacitive Soil Moisture Sensor | Soil moisture reading |
 | DHT22 Sensor | Temperature & humidity |
 | BH1750 Sensor | Light intensity (lux) |
-| MCP3008 ADC | Analog-to-digital conversion |
+| Raindrop Module | Trace water on leaf surface |
+| ADS1115 ADC | Analog-to-digital conversion |
 
 ## 🧮 How It Works
 
